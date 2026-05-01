@@ -1,8 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f8fc;
+  --foreground: #0f172a;
+  --brand-primary: #1e2a78;
+  --brand-secondary: #22d3ee;
+  --status-success: #16a34a;
+  --status-warning: #d97706;
+  --status-error: #dc2626;
 }
 
 @theme inline {
@@ -12,15 +17,30 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+@layer components {
+  .ds-card {
+    @apply rounded-2xl border border-slate-200/70 bg-white shadow-[0_8px_30px_rgba(15,23,42,0.08)];
+  }
+
+  .ds-button-primary {
+    @apply rounded-xl bg-[#1E2A78] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#293B8C] disabled:cursor-not-allowed disabled:bg-slate-300;
+  }
+
+  .ds-button-secondary {
+    @apply rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-indigo-300;
+  }
+
+  .ds-input {
+    @apply mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm outline-none transition focus:border-indigo-500;
+  }
+
+  .ds-modal {
+    @apply rounded-3xl bg-white p-6 shadow-2xl md:p-8;
+  }
 }

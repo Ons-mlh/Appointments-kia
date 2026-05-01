@@ -1,0 +1,221 @@
+{
+  "bookings": [
+    {
+      "id": "3b9c7db6-c3c3-4f64-9543-e590e1a4806d",
+      "status": "pending",
+      "vehicle": {
+        "plateType": "TUN",
+        "serie": "198",
+        "sequence": "2307",
+        "vin": "KNADN511AH6822582"
+      },
+      "serviceId": "vidange",
+      "date": "2026-05-05T23:00:00.000Z",
+      "time": "13:30",
+      "agentId": "ag-3",
+      "customer": {
+        "phone": "+21624029896",
+        "email": "ons.mlh1@gmail.com"
+      },
+      "otp": {
+        "hash": "e4d25fe32468d0a416aa7e76c3aef1bc4cb0e74f1e304210c302e93d5a284a90",
+        "method": "email",
+        "identifier": "ons.mlh1@gmail.com",
+        "expiresAt": 1777558632792,
+        "attempts": 0,
+        "maxAttempts": 5,
+        "resendAvailableAt": 1777558392792,
+        "verifiedAt": null
+      },
+      "createdAt": 1777557999289,
+      "updatedAt": 1777558332792,
+      "confirmedAt": null
+    },
+    {
+      "id": "b8d23971-3dbd-47fa-af70-22dfc3db45f0",
+      "status": "pending",
+      "vehicle": {
+        "plateType": "TUN",
+        "serie": "198",
+        "sequence": "2307",
+        "vin": "KNADN511AH6822582"
+      },
+      "serviceId": "revision",
+      "date": "2026-05-04T23:00:00.000Z",
+      "time": "15:30",
+      "agentId": "ag-3",
+      "customer": {
+        "phone": "+21624029896",
+        "email": "ons.mlh1@gmail.com"
+      },
+      "otp": {
+        "hash": null,
+        "method": null,
+        "identifier": null,
+        "expiresAt": null,
+        "attempts": 0,
+        "maxAttempts": 5,
+        "resendAvailableAt": null,
+        "verifiedAt": null
+      },
+      "createdAt": 1777557583338,
+      "updatedAt": 1777557583338,
+      "confirmedAt": null
+    },
+    {
+      "id": "5e9deb7a-ba7a-453c-bec5-8738aa21fc10",
+      "status": "pending",
+      "vehicle": {
+        "plateType": "TUN",
+        "serie": "198",
+        "sequence": "2307",
+        "vin": "KNADN511AH6822582"
+      },
+      "serviceId": "revision",
+      "date": "2026-05-06T23:00:00.000Z",
+      "time": "14:30",
+      "agentId": "ag-2",
+      "customer": {
+        "phone": "+21624029896",
+        "email": "ons.mlh1@gmail.com"
+      },
+      "otp": {
+        "hash": null,
+        "method": null,
+        "identifier": null,
+        "expiresAt": null,
+        "attempts": 0,
+        "maxAttempts": 5,
+        "resendAvailableAt": null,
+        "verifiedAt": null
+      },
+      "createdAt": 1777552037716,
+      "updatedAt": 1777552037716,
+      "confirmedAt": null
+    },
+    {
+      "id": "686a6d0a-9d5e-44df-b851-9779ff13f972",
+      "status": "confirmed",
+      "vehicle": {
+        "plateType": "TUN",
+        "serie": "198",
+        "sequence": "2307",
+        "vin": "KNADN511AH6822582"
+      },
+      "serviceId": "vidange",
+      "date": "2026-05-04T23:00:00.000Z",
+      "time": "14:30",
+      "agentId": "ag-2",
+      "customer": {
+        "phone": "+21624029896",
+        "email": "ons.mlh1@gmail.com"
+      },
+      "otp": {
+        "hash": null,
+        "method": "email",
+        "identifier": "ons.mlh1@gmail.com",
+        "expiresAt": 1777552005430,
+        "attempts": 0,
+        "maxAttempts": 5,
+        "resendAvailableAt": 1777551765430,
+        "verifiedAt": 1777551736237
+      },
+      "createdAt": 1777551705000,
+      "updatedAt": 1777551736237,
+      "confirmedAt": 1777551736237
+    },
+    {
+      "id": "2293b55a-8b64-4405-bf41-520d1163e29c",
+      "status": "pending",
+      "vehicle": {
+        "plateType": "TUN",
+        "serie": "198",
+        "sequence": "2307",
+        "vin": "KNADN511AH6822582"
+      },
+      "serviceId": "reparation",
+      "date": "2026-05-04T23:00:00.000Z",
+      "time": "10:30",
+      "agentId": "ag-3",
+      "customer": {
+        "phone": "+21650122281",
+        "email": "ons.el.maleh@gmail.com"
+      },
+      "otp": {
+        "hash": "096eb7a6039d63752891e7a48640936ec8198631e7aee006940c4fdffcff2ad7",
+        "method": "email",
+        "identifier": "ons.el.maleh@gmail.com",
+        "expiresAt": 1777551903990,
+        "attempts": 0,
+        "maxAttempts": 5,
+        "resendAvailableAt": 1777551663990,
+        "verifiedAt": null
+      },
+      "createdAt": 1777551277371,
+      "updatedAt": 1777551603990,
+      "confirmedAt": null
+    },
+    {
+      "id": "e92d2dd7-460a-45bb-a583-183ba048624d",
+      "status": "pending",
+      "vehicle": {
+        "plateType": "TUN",
+        "serie": "198",
+        "sequence": "2307",
+        "vin": "KNADN511AH6822582"
+      },
+      "serviceId": "vidange",
+      "date": "2026-05-04T23:00:00.000Z",
+      "time": "15:30",
+      "agentId": "ag-3",
+      "customer": {
+        "phone": "+21650122281",
+        "email": "ons.el.maleh@gmail.com"
+      },
+      "otp": {
+        "hash": "93332e621687202a5d532ea58534c8dd00ed1276a40a1ce2801a1944f073eba9",
+        "method": "sms",
+        "identifier": "+21650122281",
+        "expiresAt": 1777551294218,
+        "attempts": 0,
+        "maxAttempts": 5,
+        "resendAvailableAt": 1777551054218,
+        "verifiedAt": null
+      },
+      "createdAt": 1777550931156,
+      "updatedAt": 1777550994218,
+      "confirmedAt": null
+    },
+    {
+      "id": "30fee49a-e6ec-4b1f-9be5-3496483ac518",
+      "status": "pending",
+      "vehicle": {
+        "plateType": "TUN",
+        "serie": "198",
+        "sequence": "2307",
+        "vin": "KNADN511AH6822582"
+      },
+      "serviceId": "diagnostic",
+      "date": "2026-05-04T23:00:00.000Z",
+      "time": "14:30",
+      "agentId": "ag-1",
+      "customer": {
+        "phone": "+21624029896",
+        "email": "ons.el.maleh@gmail.com"
+      },
+      "otp": {
+        "hash": "1698442f6ef331d7f77fdc83a823d86e0f4f4e5b3fcb3b31b5dbb5633c2cca7b",
+        "method": "sms",
+        "identifier": "+21624029896",
+        "expiresAt": 1777551177323,
+        "attempts": 0,
+        "maxAttempts": 5,
+        "resendAvailableAt": 1777550937323,
+        "verifiedAt": null
+      },
+      "createdAt": 1777550588400,
+      "updatedAt": 1777550877323,
+      "confirmedAt": null
+    }
+  ]
+}
